@@ -1,0 +1,12 @@
+[project]
+name = "ncm-tool"
+version = "0.2.0"
+description = "Convert NetEase Cloud Music .ncm files to flac/mp3 with tags and cover"
+requires-python = ">=3.8"
+dependencies = ["pycryptodome>=3.18", "mutagen>=1.47"]
+
+[project.scripts]
+ncm = "ncm_tool.cli:main"
+
+[tool.setuptools]
+packages = ["ncm_tool"]
